@@ -131,3 +131,73 @@ This short course gave me practical experience in using Python to solve problems
 One of my biggest takeaways was understanding that good programming is not just about making code work. It is also about making it efficient, organised, reusable, and easier for other developers to understand.
 
 I consider this project an important step in developing my programming and data science skills.
+
+# THE Evidence
+
+# Linear search in notebook1
+
+<img width="680" height="787" alt="Linear search1" src="https://github.com/user-attachments/assets/a559cbff-c4c5-483f-a459-d76427529f65" />
+
+Binary search 
+
+<img width="836" height="836" alt="binary search 1" src="https://github.com/user-attachments/assets/8014289a-366e-406c-8e35-0cb3152461b2" />
+
+Merge sort 
+
+<img width="622" height="830" alt="merge sort1" src="https://github.com/user-attachments/assets/eb90cabd-2481-4eda-838f-907babe56cff" />
+
+
+# The field class from notebook2
+
+<img width="636" height="815" alt="field class" src="https://github.com/user-attachments/assets/e556b0dd-43b2-48da-967c-8f5948e1b6a3" />
+
+The build_field factory
+
+<img width="1101" height="800" alt="build field factory" src="https://github.com/user-attachments/assets/e0f4519a-cfdd-45a3-9b89-85179e8a657f" />
+
+
+Inheritance - crop specific subclasses
+
+<img width="1200" height="778" alt="inheritance2" src="https://github.com/user-attachments/assets/e5468342-b2e8-4024-b349-88082cb0e50c" />
+
+
+# Crop distribution from notebook3
+
+<img width="809" height="807" alt="crop distribution3" src="https://github.com/user-attachments/assets/98ef3d7d-c915-44f6-afba-86550953a817" />
+
+
+Soil fertility by type
+
+<img width="956" height="775" alt="soil fertile3" src="https://github.com/user-attachments/assets/54ff4a22-7214-417e-ad14-463191cdb716" />
+
+Climate and geography by crop
+
+<img width="1811" height="798" alt="crop geography 3" src="https://github.com/user-attachments/assets/53d6b529-66da-4488-b73a-9f744e2d5fdc" />
+
+The top-performing crop
+
+<img width="1037" height="623" alt="top perform crop" src="https://github.com/user-attachments/assets/1dcec64f-10b5-4824-af19-fbd7e5ae943d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
