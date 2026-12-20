@@ -101,4 +101,4 @@ The rainfall differences found at four weather stations should be investigated b
 
 **Final judgement:** The dataset is useful for exploratory analysis, but further checks are necessary before it can be treated as fully validated for important agricultural decisions.
 
-**Published report:** [Add your GitHub Pages URL here]
+**Published report:** []
