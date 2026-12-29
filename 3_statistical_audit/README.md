@@ -39,7 +39,7 @@ A significance level of 0.05 was used for hypothesis testing.
 
 Average rainfall differs considerably across the five provinces. Rural_Amanzi recorded the lowest average rainfall at approximately 723.63 mm, while Rural_Sokoto recorded the highest at approximately 1,705.08 mm.
 
-<img width="1026" height="710" alt="F1_rainfall_by_province B" src="https://github.com/user-attachments/assets/89052ae5-5f13-4933-ad79-a4dde565a88b" />
+<img width="1781" height="831" alt="F1_rainfall_by_province" src="https://github.com/user-attachments/assets/78414cdd-08fa-4d7c-911c-769bc2227768" />
 
 
 These differences show that rainfall is not evenly distributed across the study areas. This is important when interpreting agricultural conditions and comparing farming outcomes between provinces.
@@ -66,7 +66,8 @@ However, the highest elevation group contained only 17 field records, compared w
 
 One-sample t-tests were used to compare recorded rainfall measurements with published reference values. At a 0.05 significance level, four out of five stations showed statistically significant differences. Station 1 did not show a statistically significant difference (p = 0.06741).
 
-![Rainfall hypothesis test results](exhibits/F4_rainfall_hypothesis_test.png)
+<img width="1302" height="837" alt="F4_rainfall_hypothesis_test" src="https://github.com/user-attachments/assets/e13e2aac-034c-4cd8-bdc5-1f3000dd3329" />
+
 
 These results indicate that the recorded rainfall measurements do not fully agree with the published reference values. The differences should be investigated to determine whether they are related to measurement methods, data collection periods, station information or recording errors.
 
@@ -76,7 +77,8 @@ Welch's independent two-sample t-test was used to compare field measurements wit
 
 All 15 comparisons returned p-values greater than 0.05. Therefore, the analysis did not find statistically significant differences between the compared sample means.
 
-![Welch's t-test results](exhibits/F5_welch_test_results.png)
+<img width="1421" height="826" alt="F5_welch_test_results" src="https://github.com/user-attachments/assets/bd56cd23-d541-4962-8469-53255a79e18f" />
+
 
 This does not prove that the datasets are identical or completely accurate. It only means that the tests did not find sufficient evidence of a difference in the compared means.
 
@@ -101,4 +103,4 @@ The rainfall differences found at four weather stations should be investigated b
 
 **Final judgement:** The dataset is useful for exploratory analysis, but further checks are necessary before it can be treated as fully validated for important agricultural decisions.
 
-**Published report:** []
+**Published report:**[https://github.com/Aura-Joyce/maji-ndogo-analytics-portfolio.git]
